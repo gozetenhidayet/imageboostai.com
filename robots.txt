@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /final-merged/
+Disallow: /server/
 
 Sitemap: https://imageboostai.com/sitemap.xml

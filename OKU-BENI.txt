@@ -1,0 +1,8 @@
+YUKLEME (kisa):
+1) Bu zip'in ICINDEKI her sey repo'nun kok dizinine yuklenecek (ayni klasor yapisi, ustune yazar).
+   OKU-BENI.txt dosyasini yuklemenize gerek yok.
+2) GitHub'da silinecekler (web arayuzunden): final-merged/ klasoru, server/ klasoru,
+   toolnova-widget.html, imageboostai-ads.txt, DEPLOYMENT_CHECKLIST_TR.txt, ImageBoostAI-SEO-ACTION-PLAN.md
+   (Silinmeseler de robots.txt bunlari engelliyor; ama temiz olmasi tercih edilir.)
+3) Search Console: sitemap.xml'i tekrar gonderin, ana sayfa + 5-6 arac sayfasi icin "Dizine eklenmesini iste".
+4) contact@imageboostai.com adresinin calistigindan (yonlendirme) emin olun.
